@@ -1,0 +1,437 @@
+/* =====================================================
+   HiHQ — Dark Variant
+   Fresh dark palette for client comparison preview.
+   Applied via .dark-variant on .hihq-root wrapper.
+   Does NOT modify originals or the existing dark.css.
+
+   Palette:
+   --dv-bg:        #0F1117  page background
+   --dv-soft:      #161C26  card / soft section surface
+   --dv-surface:   #1E2530  feature section surface (why, testi)
+   --dv-ink:       #F0F4F8  headings / primary text
+   --dv-body:      #CBD5E1  paragraphs / nav links
+   --dv-muted:     #7D8FA6  captions / secondary text
+   --dv-line:      #2A3442  borders / dividers
+   --dv-green:     #AECB6D  brand accent (unchanged)
+   --dv-green-h:   #BDD97A  accent hover / em italic
+   --dv-footer:    #090C10  footer background
+   --dv-error:     #FC8181  form error text
+   ===================================================== */
+
+/* ── Root variable overrides ─────────────────────────── */
+.dark-variant {
+  --bg:       #0F1117;
+  --bg-soft:  #161C26;
+  --ink:      #F0F4F8;
+  --muted:    #7D8FA6;
+  --line:     #2A3442;
+  --navy:     #F0F4F8;   /* becomes off-white heading colour */
+  --navy-2:   #090C10;
+  --green:    #AECB6D;
+  --green-700:#BDD97A;
+  background: #0F1117;
+  color: #F0F4F8;
+}
+
+/* ── HEADER ──────────────────────────────────────────── */
+.dark-variant .hihq-header {
+  background: rgba(15, 17, 23, 0.92);
+  backdrop-filter: saturate(180%) blur(12px);
+  -webkit-backdrop-filter: saturate(180%) blur(12px);
+}
+.dark-variant .hihq-header.is-scrolled {
+  border-bottom-color: #2A3442;
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.4);
+}
+.dark-variant .primary-nav a         { color: #CBD5E1; }
+.dark-variant .primary-nav a:hover,
+.dark-variant .primary-nav a.is-active { color: #AECB6D; }
+.dark-variant .primary-nav a::after  { background: #AECB6D; }
+.dark-variant .ghost-link            { color: #CBD5E1; }
+.dark-variant .ghost-link:hover      { color: #BDD97A; }
+.dark-variant .mobile-toggle         { color: #F0F4F8; }
+.dark-variant .mobile-drawer         { background: #161C26; border-color: #2A3442; }
+.dark-variant .mobile-drawer a       { color: #CBD5E1; }
+
+/* ── BUTTONS ─────────────────────────────────────────── */
+.dark-variant .btn-primary {
+  background: #AECB6D;
+  color: #0F1117;
+}
+.dark-variant .btn-primary:hover {
+  background: #BDD97A;
+  color: #0F1117;
+  box-shadow: 0 8px 24px rgba(174, 203, 109, 0.35);
+}
+.dark-variant .btn-primary-green       { background: #AECB6D; color: #0F1117; }
+.dark-variant .btn-primary-green:hover { background: #BDD97A; color: #0F1117; }
+
+/* btn-dark on general dark sections (off-white button) */
+.dark-variant .btn-dark {
+  background: #F0F4F8;
+  color: #0F1117;
+}
+.dark-variant .btn-dark:hover { background: #CBD5E1; color: #0F1117; }
+
+/* btn-ghost-dark on general dark sections */
+.dark-variant .btn-ghost-dark {
+  border-color: rgba(240, 244, 248, 0.4);
+  color: #F0F4F8;
+  background: transparent;
+}
+.dark-variant .btn-ghost-dark:hover { background: #F0F4F8; color: #0F1117; }
+
+/* Inside the green CTA band — buttons must contrast with green, not dark */
+.dark-variant .cta .btn-dark {
+  background: #0F1117;
+  color: #F0F4F8;
+}
+.dark-variant .cta .btn-dark:hover { background: #161C26; }
+.dark-variant .cta .btn-ghost-dark {
+  border-color: #0F1117;
+  color: #0F1117;
+  background: transparent;
+}
+.dark-variant .cta .btn-ghost-dark:hover { background: #0F1117; color: #F0F4F8; }
+
+/* ── EM ITALIC (brand italic accent) ─────────────────── */
+.dark-variant em { color: #AECB6D; }
+
+/* ── HERO / PAGE HERO ────────────────────────────────── */
+.dark-variant .hero,
+.dark-variant .page-hero {
+  background: linear-gradient(180deg, #0F1117 0%, #161C26 100%);
+}
+.dark-variant .hero-watermark          { opacity: 0.05; }
+.dark-variant .hero-title,
+.dark-variant .page-title              { color: #F0F4F8; }
+.dark-variant .hero-sub,
+.dark-variant .page-lede               { color: #7D8FA6; }
+
+.dark-variant .eyebrow {
+  background: #161C26;
+  border-color: #2A3442;
+  color: #F0F4F8;
+}
+.dark-variant .popular-pill {
+  background: #161C26;
+  border-color: #2A3442;
+  color: #CBD5E1;
+}
+.dark-variant .popular-pill:hover    { border-color: #AECB6D; color: #AECB6D; }
+.dark-variant .popular-pill.is-link  { background: #AECB6D; color: #0F1117; border-color: #AECB6D; }
+.dark-variant .popular-pill.is-link:hover { background: #BDD97A; }
+.dark-variant .popular-label         { color: #7D8FA6; }
+.dark-variant .trust-row li          { color: #7D8FA6; }
+
+/* ── SEARCH BAR ──────────────────────────────────────── */
+.dark-variant .search-bar {
+  background: #161C26;
+  border-color: #2A3442;
+  box-shadow: 0 14px 40px -18px rgba(0, 0, 0, 0.6);
+}
+.dark-variant .search-divider           { background: #2A3442; }
+.dark-variant .search-field             { color: #7D8FA6; }
+.dark-variant .search-suburb select    { color: #F0F4F8; background: transparent; }
+.dark-variant .search-query input      { color: #F0F4F8; }
+.dark-variant .search-query input::placeholder { color: #7D8FA6; }
+
+/* ── HERO STAT / PHOTO TAG ───────────────────────────── */
+.dark-variant .hero-stat               { background: #161C26; border-color: #2A3442; }
+.dark-variant .hero-stat-label         { color: #7D8FA6; }
+.dark-variant .photo-tag               { background: rgba(22, 28, 38, 0.95); color: #F0F4F8; }
+.dark-variant .mascot-float {
+  box-shadow: 0 24px 60px -22px rgba(174, 203, 109, 0.5), 0 0 0 10px #0F1117;
+}
+
+/* ── KICKERS / SECTION HEADINGS ──────────────────────── */
+.dark-variant .kicker              { color: #AECB6D; }
+.dark-variant .kicker.on-dark      { color: #AECB6D; }
+.dark-variant .section-title       { color: #F0F4F8; }
+.dark-variant .section-title.on-dark { color: #F0F4F8; }
+.dark-variant .section-lede        { color: #7D8FA6; }
+.dark-variant .text-link           { color: #CBD5E1; border-bottom-color: #AECB6D; }
+.dark-variant .text-link:hover     { color: #AECB6D; }
+
+/* ── SERVICE STRIP ───────────────────────────────────── */
+.dark-variant .strip               { background: #161C26; border-top-color: #2A3442; }
+.dark-variant .strip-title         { color: #F0F4F8; }
+.dark-variant .strip-hint          { color: #7D8FA6; }
+.dark-variant .strip-card          { background: #0F1117; border-color: #2A3442; }
+.dark-variant .strip-card:hover    { border-color: #AECB6D; }
+.dark-variant .strip-name          { color: #F0F4F8; }
+.dark-variant .strip-arrow         { background: #161C26; color: #CBD5E1; }
+.dark-variant .strip-card:hover .strip-arrow { background: #AECB6D; color: #0F1117; }
+
+/* "Browse all 30+" card — stays light to pop against dark strip */
+.dark-variant .strip-card-all      { background: #F0F4F8; border-color: #F0F4F8; }
+.dark-variant .strip-card-all:hover { background: #CBD5E1; border-color: #AECB6D; }
+.dark-variant .strip-all-wrap {
+  background: linear-gradient(135deg, #DEE4EB 0%, #F0F4F8 100%);
+}
+.dark-variant .strip-card-all:hover .strip-all-wrap {
+  background: linear-gradient(135deg, #CBD5E1 0%, #DEE4EB 100%);
+}
+.dark-variant .strip-all-num       { color: #BDD97A; }
+.dark-variant .strip-all-line      { color: #4B5660; }
+.dark-variant .strip-card-all .strip-name { color: #0F1117; }
+.dark-variant .strip-arrow-green   { background: #AECB6D !important; color: #0F1117 !important; }
+.dark-variant .strip-overlay {
+  background: linear-gradient(180deg, transparent 60%, rgba(0, 0, 0, 0.45) 100%);
+}
+
+/* ── SERVICES SECTIONS ───────────────────────────────── */
+.dark-variant .services            { background: #0F1117; border-top-color: #2A3442; }
+.dark-variant .vendors-section     { background: #0F1117; }
+.dark-variant .coming-section      { background: #161C26; }
+.dark-variant .empty-section       { background: #0F1117; }
+.dark-variant .empty-note          { color: #7D8FA6; }
+
+.dark-variant .vendor-card,
+.dark-variant .vendor-card-link    { background: #161C26; border-color: #2A3442; }
+.dark-variant .vendor-card:hover,
+.dark-variant .vendor-card-link:hover { border-color: #AECB6D; }
+.dark-variant .vendor-icon         { background: #0F1117; }
+
+/* ── All HiHQ line-art icons: white strokes, green accents stay ─── */
+/* The base svg element has stroke="#1C2229"; child paths inherit it.
+   We override at the svg level so all inheriting children go white. */
+.dark-variant .vendor-icon svg,
+.dark-variant .why-icon svg {
+  stroke: #F0F4F8;
+}
+/* Explicit green-stroke paths must be re-declared to win the cascade */
+.dark-variant .vendor-icon svg [stroke="#AECB6D"],
+.dark-variant .why-icon svg [stroke="#AECB6D"] {
+  stroke: #AECB6D;
+}
+/* Green-fill dots stay green */
+.dark-variant .vendor-icon svg [fill="#AECB6D"],
+.dark-variant .why-icon svg [fill="#AECB6D"] {
+  fill: #AECB6D;
+}
+/* ElectricianIcon: filled shape uses green fill + dark outline — keep outline dark */
+.dark-variant .vendor-icon svg [fill="#AECB6D"][stroke="#1C2229"] {
+  fill: #AECB6D;
+  stroke: #1C2229;
+}
+
+/* ── HouseMark watermark: make visible on dark ── */
+.dark-variant .hero-watermark {
+  stroke: rgba(240, 244, 248, 0.06);
+}
+
+/* ── Version switcher: flip which pill is visible ── */
+.dark-variant .version-link-dark-only  { display: none; }
+.dark-variant .version-link-light-only { display: inline-flex; }
+
+/* ── Header logo: invert dark ink wordmark to white on dark bg ── */
+.dark-variant .logo-img {
+  filter: brightness(0) invert(1);
+}
+.dark-variant .vendor-cat          { color: #BDD97A; }
+.dark-variant .vendor-biz,
+.dark-variant .coming-name         { color: #F0F4F8; }
+.dark-variant .vendor-desc,
+.dark-variant .coming-desc         { color: #7D8FA6; }
+.dark-variant .vendor-foot         { border-top-color: #2A3442; }
+.dark-variant .vendor-area,
+.dark-variant .vendor-meta-row .muted { color: #7D8FA6; }
+.dark-variant .vendor-rating strong { color: #F0F4F8; }
+.dark-variant .vendor-link,
+.dark-variant .vendor-view-link,
+.dark-variant .coming-link         { color: #AECB6D; }
+.dark-variant .vendor-badge        { background: #161C26; color: #F0F4F8; border: 1px solid #2A3442; }
+.dark-variant .vendor-card-link:hover .vendor-view-link { color: #BDD97A; }
+
+.dark-variant .coming-card-v2      { background: #0F1117; border-color: #2A3442; }
+.dark-variant .coming-card-v2:hover { border-color: #AECB6D; }
+.dark-variant .get-quote           { background: #161C26; color: #7D8FA6; }
+.dark-variant .coming-soon-band    { background: #161C26; }
+.dark-variant .coming-card         { background: #0F1117; border-color: #2A3442; }
+
+/* ── WHY HIHQ (dark band → slightly lighter surface) ─── */
+.dark-variant .why-band            { background: #1E2530; }
+.dark-variant .why-band::before {
+  background: radial-gradient(circle, rgba(174, 203, 109, 0.12) 0%, transparent 60%);
+}
+.dark-variant .why-card            { background: rgba(255,255,255,0.03); border-color: rgba(255,255,255,0.07); }
+.dark-variant .why-card:hover      { background: rgba(174,203,109,0.08); border-color: rgba(174,203,109,0.32); }
+.dark-variant .why-icon            { background: rgba(174, 203, 109, 0.14); }
+.dark-variant .why-icon svg        { stroke: #F0F4F8; }
+.dark-variant .why-icon svg [stroke="#AECB6D"] { stroke: #AECB6D; }
+.dark-variant .why-icon svg [fill="#AECB6D"]   { fill: #AECB6D; }
+.dark-variant .why-title           { color: #F0F4F8; }
+.dark-variant .why-desc            { color: rgba(240, 244, 248, 0.7); }
+
+/* ── HOW IT WORKS ────────────────────────────────────── */
+.dark-variant .how                 { background: #0F1117; }
+.dark-variant .how-step            { background: #161C26; }
+.dark-variant .how-step:hover      { background: #1A2130; }
+.dark-variant .how-title           { color: #F0F4F8; }
+.dark-variant .how-desc            { color: #7D8FA6; }
+.dark-variant .how-connector       { background: #2A3442; }
+.dark-variant .how-connector::after { border-left-color: #2A3442; }
+
+/* ── TESTIMONIAL ─────────────────────────────────────── */
+.dark-variant .testi               { background: #1E2530; }
+.dark-variant .testi-quote         { color: #F0F4F8; }
+.dark-variant .testi-name          { color: #F0F4F8; }
+.dark-variant .testi-meta          { color: rgba(240, 244, 248, 0.6); }
+.dark-variant .testi-quotemark     { color: rgba(174, 203, 109, 0.1); }
+
+/* ── CTA BAND (green — keep, adjust internals) ───────── */
+.dark-variant .cta                 { background: #AECB6D; }
+.dark-variant .cta-title           { color: #0F1117; }
+.dark-variant .cta-title em        { color: #1E2530; }
+.dark-variant .cta-sub             { color: rgba(15, 17, 23, 0.8); }
+.dark-variant .cta-mascot          { background: rgba(30, 37, 48, 0.25); }
+
+/* ── FOOTER ──────────────────────────────────────────── */
+.dark-variant .footer              { background: #090C10; }
+.dark-variant .footer-blurb        { color: rgba(240, 244, 248, 0.65); }
+.dark-variant .footer-contact      { color: rgba(240, 244, 248, 0.55); }
+.dark-variant .footer-cols h4      { color: #F0F4F8; }
+.dark-variant .footer-cols a       { color: rgba(240, 244, 248, 0.6); }
+.dark-variant .footer-cols a:hover { color: #AECB6D; }
+.dark-variant .footer-bottom       { border-top-color: rgba(240, 244, 248, 0.08); color: rgba(240, 244, 248, 0.5); }
+
+/* ── ABOUT — PULL QUOTE ──────────────────────────────── */
+.dark-variant .pull-quote          { background: #161C26; border-color: #2A3442; }
+.dark-variant .pull-quote blockquote { color: #F0F4F8; }
+.dark-variant .pull-quote-by       { color: #7D8FA6; }
+
+/* ── ABOUT — STORY ───────────────────────────────────── */
+.dark-variant .story               { background: #0F1117; }
+.dark-variant .story-right p       { color: #CBD5E1; }
+
+/* ── ABOUT — BOTH SIDES ──────────────────────────────── */
+.dark-variant .both-sides          { background: #161C26; }
+.dark-variant .benefit-block       { background: #0F1117; border-color: #2A3442; }
+.dark-variant .benefit-block:hover { border-color: #AECB6D; }
+.dark-variant .benefit-block-alt   { background: #1E2530; border-color: #1E2530; }
+.dark-variant .benefit-block-alt .benefit-title { color: #F0F4F8; }
+.dark-variant .benefit-block-alt .benefit-desc  { color: rgba(240, 244, 248, 0.7); }
+.dark-variant .benefit-block-alt .block-cta     { color: #AECB6D; border-color: #AECB6D; }
+.dark-variant .benefit-tag         { color: #AECB6D; }
+.dark-variant .benefit-block-alt .benefit-tag   { color: #AECB6D; }
+.dark-variant .benefit-title       { color: #F0F4F8; }
+.dark-variant .benefit-desc        { color: #7D8FA6; }
+.dark-variant .block-cta           { color: #AECB6D; border-color: #AECB6D; }
+
+/* ── PROCESS PAGE ────────────────────────────────────── */
+.dark-variant .process-steps       { background: #0F1117; }
+.dark-variant .process-step        { border-top-color: #2A3442; }
+.dark-variant .process-step:last-child { border-bottom-color: #2A3442; }
+.dark-variant .process-step-title  { color: #F0F4F8; }
+.dark-variant .process-step-desc   { color: #CBD5E1; }
+.dark-variant .process-step-bullets li { color: #CBD5E1; }
+
+/* Transparent is/is-not */
+.dark-variant .transparent         { background: #161C26; }
+.dark-variant .transparent-col     { background: #0F1117; border-color: #2A3442; }
+.dark-variant .transparent-col h3  { color: #F0F4F8; }
+.dark-variant .transparent-col li  { color: #CBD5E1; }
+.dark-variant .tick-square.is-no   { background: rgba(252, 129, 129, 0.18); color: #FC8181; }
+.dark-variant .transparent-no      { background: rgba(252, 129, 129, 0.08); border-color: rgba(252, 129, 129, 0.18); }
+.dark-variant .transparent-no h3   { color: #FC8181; }
+
+/* ── VENDOR PROFILE PAGE ─────────────────────────────── */
+.dark-variant .vendor-hero {
+  background: linear-gradient(180deg, #0F1117 0%, #161C26 100%);
+  border-bottom-color: #2A3442;
+}
+.dark-variant .vendor-tagline       { color: #AECB6D; }
+.dark-variant .verified-chip        { background: rgba(174, 203, 109, 0.15); color: #AECB6D; }
+.dark-variant .vendor-category-pill { background: #AECB6D; color: #0F1117; }
+.dark-variant .back-link            { color: #7D8FA6; }
+.dark-variant .back-link:hover      { color: #AECB6D; }
+.dark-variant .vendor-body          { background: #0F1117; }
+.dark-variant .vendor-section-title { color: #F0F4F8; }
+.dark-variant .vendor-section-title em { color: #AECB6D; }
+.dark-variant .vendor-paragraph     { color: #CBD5E1; }
+.dark-variant .vendor-list li       { color: #CBD5E1; }
+.dark-variant .vendor-list svg      { color: #AECB6D; }
+.dark-variant .cred-item            { background: #161C26; border-color: #2A3442; color: #CBD5E1; }
+.dark-variant .cred-item svg        { color: #AECB6D; }
+.dark-variant .review-card          { background: #161C26; }
+.dark-variant .review-text          { color: #F0F4F8; }
+.dark-variant .review-by            { color: #7D8FA6; }
+.dark-variant .review-by strong     { color: #F0F4F8; }
+
+/* ── FORM CARD ───────────────────────────────────────── */
+.dark-variant .form-card            { background: #161C26; border-color: #2A3442; box-shadow: 0 14px 40px -22px rgba(0,0,0,0.6); }
+.dark-variant .form-card-title      { color: #F0F4F8; }
+.dark-variant .form-card-sub        { color: #7D8FA6; }
+.dark-variant .field-label          { color: #CBD5E1; }
+.dark-variant .field-optional       { color: #7D8FA6; }
+.dark-variant .field-input,
+.dark-variant .field-input:focus,
+.dark-variant .field-input:focus-visible {
+  background: #0F1117 !important;
+  border-color: #2A3442;
+  color: #F0F4F8;
+}
+.dark-variant .field-input::placeholder    { color: #7D8FA6; }
+.dark-variant .field-input:hover           { border-color: #3A4455; }
+.dark-variant .field-input:focus {
+  border-color: #AECB6D !important;
+  box-shadow: 0 0 0 4px rgba(174, 203, 109, 0.15) !important;
+}
+.dark-variant .field-input.is-error {
+  border-color: #FC8181 !important;
+  box-shadow: 0 0 0 4px rgba(252, 129, 129, 0.12) !important;
+}
+.dark-variant .field-select {
+  background-image:
+    linear-gradient(45deg, transparent 50%, #7D8FA6 50%),
+    linear-gradient(135deg, #7D8FA6 50%, transparent 50%);
+}
+.dark-variant .field-checkbox       { color: #7D8FA6; }
+.dark-variant .field-checkbox input { accent-color: #AECB6D; }
+.dark-variant .field-checkbox.is-error { color: #FC8181; }
+.dark-variant .field-error          { color: #FC8181; }
+.dark-variant .form-card-foot       { border-top-color: #2A3442; }
+.dark-variant .form-card-foot-link  { color: #CBD5E1; }
+.dark-variant .form-card-foot-link:hover { color: #AECB6D; }
+.dark-variant .form-success-tick    { background: #AECB6D; color: #0F1117; }
+.dark-variant .form-success h4      { color: #F0F4F8; }
+.dark-variant .form-success p       { color: #7D8FA6; }
+.dark-variant .form-note            { color: #7D8FA6; }
+
+/* ── LIST BUSINESS ───────────────────────────────────── */
+.dark-variant .benefits-band        { background: #1E2530; }
+.dark-variant .benefit-tile         { background: rgba(255,255,255,0.03); border-color: rgba(255,255,255,0.07); }
+.dark-variant .benefit-tile:hover   { background: rgba(174,203,109,0.08); border-color: rgba(174,203,109,0.32); }
+.dark-variant .benefit-tile h3      { color: #F0F4F8; }
+.dark-variant .benefit-tile p       { color: rgba(240, 244, 248, 0.72); }
+.dark-variant .lb-process           { background: #0F1117; }
+.dark-variant .stat-strip           { border-top-color: #2A3442; }
+.dark-variant .stat-num             { color: #AECB6D; }
+.dark-variant .stat-label           { color: #7D8FA6; }
+
+/* ── CONTACT PAGE ────────────────────────────────────── */
+.dark-variant .contact-quick-card   { background: #161C26; border-color: #2A3442; color: #CBD5E1; }
+.dark-variant .contact-quick-card:hover { border-color: #AECB6D; }
+.dark-variant .cq-icon              { background: #0F1117; color: #F0F4F8; }
+.dark-variant .cq-icon-green        { background: #AECB6D; color: #0F1117; }
+.dark-variant .cq-label             { color: #7D8FA6; }
+.dark-variant .cq-value             { color: #F0F4F8; }
+.dark-variant .contact-quick-cta    { background: #F0F4F8; border-color: #F0F4F8; color: #0F1117; }
+.dark-variant .contact-quick-cta .cq-label  { color: rgba(15, 17, 23, 0.6); }
+.dark-variant .contact-quick-cta .cq-value  { color: #0F1117; }
+.dark-variant .contact-quick-cta .cq-icon   { background: #161C26; color: #CBD5E1; }
+.dark-variant .contact-quick-cta .cq-icon-green { background: #AECB6D; color: #0F1117; }
+.dark-variant .info-h4              { color: #AECB6D; }
+.dark-variant .info-list li         { border-bottom-color: #2A3442; color: #CBD5E1; }
+.dark-variant .info-list span       { color: #7D8FA6; }
+.dark-variant .area-list li         { background: #161C26; color: #CBD5E1; }
+
+/* Accordion */
+.dark-variant .accordion            { border-top-color: #2A3442; }
+.dark-variant .acc-item             { border-bottom-color: #2A3442; }
+.dark-variant .acc-trigger          { color: #F0F4F8; }
+.dark-variant .acc-trigger:hover    { color: #AECB6D; }
+.dark-variant .acc-icon             { background: #161C26; color: #CBD5E1; }
+.dark-variant .acc-item.is-open .acc-icon { background: #AECB6D; color: #0F1117; }
+.dark-variant .acc-panel p          { color: #7D8FA6; }
